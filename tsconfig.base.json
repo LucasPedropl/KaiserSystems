@@ -16,5 +16,10 @@
 		"incremental": true,
 		"declaration": true,
 		"outDir": "dist"
+	},
+	"js": {
+		"jsx": "react-jsx",
+		"esModuleInterop": true,
+		"skipLibCheck": true
 	}
 }
